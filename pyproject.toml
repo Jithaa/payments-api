@@ -1,0 +1,19 @@
+[project]
+name = "payments-api"
+version = "0.1.0"
+description = "A small payments API built with FastAPI"
+readme = "README.md"
+authors = [
+    { name = "Jithaamithran S", email = "72763591+Jithaa@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.168.3",
+]
+
+[project.scripts]
+payments-api = "payments_api:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
