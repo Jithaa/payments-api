@@ -1,4 +1,5 @@
 from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel, Field
 
 app = FastAPI()
 
@@ -6,10 +7,6 @@ app = FastAPI()
 @app.get("/health")
 def status():
     return {"status": "ok"}
-
-
-from pydantic import BaseModel, Field
-
 payments = {}
 
 
