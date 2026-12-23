@@ -34,10 +34,11 @@ Then open http://127.0.0.1:8000/docs to try it in the browser.
 
 ## Status
 
-In progress. Payments are kept in memory, so they are lost when the server restarts.
+In progress. Payments are stored in a SQLite database, created automatically on first run.
 
 Next steps:
 
-- [ ] Store payments in a database
+- [x] Store payments in a database
+- [ ] Move from SQLite to PostgreSQL
 - [ ] Add automated tests
 - [ ] Use `Decimal` instead of `float` for amounts
